@@ -2,7 +2,7 @@
  "name": "Controle de Destinos · EsCom",
  "short_name": "Destinos EsCom",
  "start_url": "/",
- "display": "standalone",
+ "display": "browser",
  "background_color": "#ffffff",
  "theme_color": "#2f4a1f",
  "icons": [
